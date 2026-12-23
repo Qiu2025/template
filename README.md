@@ -21,7 +21,8 @@ protect `main`.
 ## First pull request
 
 - Write `AGENTS.md` for the project, and a `CLAUDE.md` that imports it.
-- Add the project's checks to `.github/workflows/ci.yml`.
+- Put all checks behind one command, such as `scripts/check.sh`, and run it in
+  `.github/workflows/ci.yml`.
 - Add its package manager to `.github/dependabot.yml`, and its build output to
   `.gitignore`.
 - Remove `LICENSE` if the project is private.
