@@ -13,9 +13,16 @@ protect `main`.
      branches**.
    - **Collaborators**: invite `sqiubot`, then accept with that account.
 3. Give the Claude GitHub App access to the repository.
-4. Open a Claude Code session in the `sqiu-bot` environment, describe the idea,
-   and ask to be interviewed before anything is built.
+4. Open a Claude Code session in the `sqiu-bot` environment and start with:
 
-The first pull request then writes `AGENTS.md` for the project with a `CLAUDE.md`
-that imports it, adds the project's checks to `.github/workflows/ci.yml`, and
-replaces this README.
+   > I want to build … Read the README, then interview me before you build
+   > anything.
+
+## First pull request
+
+- Write `AGENTS.md` for the project, and a `CLAUDE.md` that imports it.
+- Add the project's checks to `.github/workflows/ci.yml`.
+- Add its package manager to `.github/dependabot.yml`, and its build output to
+  `.gitignore`.
+- Remove `LICENSE` if the project is private.
+- Replace this README.
