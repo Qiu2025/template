@@ -9,8 +9,9 @@ protect `main`.
 2. In the new repository, open **Settings**:
    - **Rules** → **Rulesets** → **New ruleset** → **Import a ruleset**: choose
      `.github/ruleset.json`, downloaded from the repository.
-   - **General** → **Pull Requests**: select **Automatically delete head
-     branches**.
+   - **General** → **Pull Requests**: under **Allow squash merging**, set the
+     default commit message to **Pull request title**. Also select
+     **Automatically delete head branches**.
    - **Collaborators**: invite `sqiubot`, then accept with that account.
 3. Give the Claude GitHub App access to the repository.
 4. Open a Claude Code session in the `sqiu-bot` environment and start with:
