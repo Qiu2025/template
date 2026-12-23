@@ -16,5 +16,6 @@ protect `main`.
 4. Open a Claude Code session in the `sqiu-bot` environment, describe the idea,
    and ask to be interviewed before anything is built.
 
-The first pull request then writes `AGENTS.md` for the project, adds its checks
-to `.github/workflows/ci.yml`, and replaces this README.
+The first pull request then writes `AGENTS.md` for the project with a `CLAUDE.md`
+that imports it, adds the project's checks to `.github/workflows/ci.yml`, and
+replaces this README.
