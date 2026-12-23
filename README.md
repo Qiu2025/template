@@ -1,7 +1,7 @@
 # template
 
-Starting point for new projects: agent guidelines, CI, Dependabot, a license and
-the rules that protect `main`.
+Starting point for new projects: CI, Dependabot, a license and the rules that
+protect `main`.
 
 ## Start a project
 
@@ -16,5 +16,5 @@ the rules that protect `main`.
 4. Open a Claude Code session in the `sqiu-bot` environment, describe the idea,
    and ask to be interviewed before anything is built.
 
-The first pull request then fills in `AGENTS.md`, adds the project's checks to
-`.github/workflows/ci.yml`, and replaces this README.
+The first pull request then writes `AGENTS.md` for the project, adds its checks
+to `.github/workflows/ci.yml`, and replaces this README.
